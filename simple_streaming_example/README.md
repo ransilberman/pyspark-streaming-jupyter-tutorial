@@ -18,9 +18,7 @@ In order to do this, you will need to create a user in Wikimedia and obtain an A
 
 1. The following page explains how to use Wikimedia API with Python [Wikimedia APIs](https://www.mediawiki.org/wiki/Wikimedia_APIs)
 2. This page shows how to obtain an access token to connect to Wikimedia API [https://dashboard.enterprise.wikimedia.com/dashboard](https://dashboard.enterprise.wikimedia.com/dashboard)
-3. Click the 'Create Key' button
-4. Use the key type 'Personal API Token' and fill all the required fields
-5. After clicking 'create' you will get your Access Token. Save it to be used later.
+3. Click the 'Copy Access Token' button and keep the key for later use.
 
 ## (2) Setup Jupyter:
 1. Check your Python Version. Obtain 3.11 version (or any version that is compatible with PySpark4.1 Structure Streaming)
