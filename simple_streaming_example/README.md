@@ -16,8 +16,8 @@ echo $JAVA_HOME
 In this exercise, you will poll stream of updates from Wikimedia. 
 In order to do this, you will need to create a user in Wikimedia and obtain an Access Token.
 
-1. The follow page explains how to use Wikimedia API with Python [Getting_featured_content_from_Wikipedia_with_Python](https://api.wikimedia.org/wiki/Getting_featured_content_from_Wikipedia_with_Python)
-2. This page shows how to [create authentication](https://api.wikimedia.org/wiki/Special:AppManagement)
+1. The following page explains how to use Wikimedia API with Python [Wikimedia APIs](https://www.mediawiki.org/wiki/Wikimedia_APIs)
+2. This page shows how to obtain an access token to connect to Wikimedia API [https://dashboard.enterprise.wikimedia.com/dashboard](https://dashboard.enterprise.wikimedia.com/dashboard)
 3. Click the 'Create Key' button
 4. Use the key type 'Personal API Token' and fill all the required fields
 5. After clicking 'create' you will get your Access Token. Save it to be used later.
