@@ -74,7 +74,7 @@ docker run -p 9092:9092 apache/kafka:latest
 ```
 In order to view Kafka topics and debug, follow those steps:
 
-2. Obtain the docker CONTAINER ID:
+2. Open another shell and obtain the docker CONTAINER ID:
 ```bash
 docker ps
 ```
