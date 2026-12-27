@@ -89,7 +89,7 @@ After Kafka is running and after data was sent to a Kafka topic, you can see its
 ```bash
 docker exec -it <container_id_or_name> /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list
 ```
-Result may look like the following:
+When there is any existing topic, result may look like the following:
 ```bash
 wikimedia_topic_1
 ```
